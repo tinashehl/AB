@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Anaïs Burciu</title>
+  <meta name="description" content="Anaïs Burciu — Architecture student and urban designer in Germany. Background in Stadt und Raum, practical experience at ORT3 gUG Frankfurt.">
+  <meta property="og:title" content="About — Anaïs Burciu">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <div class="page-loader" role="status" aria-label="Loading">
+    <div class="loader-inner">
+      <span class="loader-monogram">AB</span>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header role="banner">
+    <nav class="nav" role="navigation" aria-label="Primary navigation">
+      <a href="index.html" class="nav__logo" aria-label="Anaïs Burciu — Home">AB</a>
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"    class="nav__link">Home</a></li>
+        <li><a href="about.html"    class="nav__link">About</a></li>
+        <li><a href="projects.html" class="nav__link">Projects</a></li>
+        <li><a href="contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__controls">
+        <button class="theme-toggle" aria-label="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="nav__hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav__mobile" id="mobile-nav" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+      <a href="index.html"    class="nav__mobile-link">Home</a>
+      <a href="about.html"    class="nav__mobile-link">About</a>
+      <a href="projects.html" class="nav__mobile-link">Projects</a>
+      <a href="contact.html"  class="nav__mobile-link">Contact</a>
+      <p class="nav__mobile-footer">Architecture &amp; Urban Design · Frankfurt</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- About Hero -->
+    <section class="about-hero" aria-labelledby="about-name">
+      <div class="container">
+        <div class="about-hero__grid">
+          <div class="about-hero__image about-hero__image--placeholder" aria-label="Portrait photograph of Anaïs Burciu">
+            <img
+              data-src="assets/images/portrait.jpg"
+              alt="Anaïs Burciu, architect and urban designer"
+              onerror="this.style.display='none'"
+            >
+          </div>
+          <div>
+            <p class="about-hero__eyebrow reveal">Architect &amp; Urban Designer</p>
+            <h1 class="about-hero__name reveal reveal-d1" id="about-name">
+              Anaïs<br>Burciu
+            </h1>
+            <p class="about-hero__intro reveal reveal-d2">
+              Based in Frankfurt, Germany, I work at the intersection of landscape,
+              healthcare architecture, and the adaptive reuse of urban heritage.
+              My practice spans academic design research and professional work
+              with ORT3 gUG, a Frankfurt-based non-profit architecture agency
+              focused on vacant spaces and community-oriented intervention.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section" aria-label="Biography and practice">
+      <div class="container">
+        <div class="about-content">
+
+          <!-- Sidebar -->
+          <aside class="about-sidebar" aria-label="Professional details">
+
+            <div class="sidebar-section reveal">
+              <h2 class="sidebar-section__title">Education</h2>
+              <ul class="sidebar-list">
+                <li>
+                  <strong>Architecture &amp; Urban Design</strong>
+                  Stadt und Raum · WiSe 2025
+                </li>
+                <li>
+                  <strong>Projekt 05</strong>
+                  Healthcare &amp; Landscape Architecture
+                </li>
+              </ul>
+            </div>
+
+            <div class="sidebar-section reveal reveal-d1">
+              <h2 class="sidebar-section__title">Experience</h2>
+              <ul class="sidebar-list">
+                <li>
+                  <strong>ORT3 gUG</strong>
+                  Architect · Frankfurt, 2025
+                </li>
+                <li>
+                  <strong>Schirn Kunsthalle</strong>
+                  Dondorfdruckerei 2.OG, 2025
+                </li>
+              </ul>
+            </div>
+
+            <div class="sidebar-section reveal reveal-d2">
+              <h2 class="sidebar-section__title">Software</h2>
+              <ul class="sidebar-list">
+                <li>AutoCAD · Revit</li>
+                <li>Rhino · Grasshopper</li>
+                <li>ArchiCAD</li>
+                <li>Adobe Creative Suite</li>
+                <li>Vectorworks</li>
+                <li>SketchUp</li>
+              </ul>
+            </div>
+
+            <div class="sidebar-section reveal reveal-d3">
+              <h2 class="sidebar-section__title">Languages</h2>
+              <ul class="sidebar-list">
+                <li><strong>German</strong> — Native</li>
+                <li><strong>French</strong> — Native</li>
+                <li><strong>English</strong> — Fluent</li>
+              </ul>
+            </div>
+
+          </aside>
+
+          <!-- Main content -->
+          <div>
+
+            <!-- Philosophy -->
+            <div class="about-main__section reveal">
+              <h2 class="about-main__heading">Design Philosophy</h2>
+              <p class="about-main__text">
+                Architecture, for me, begins with listening — to the land, to the people
+                who will inhabit a building, and to the layers of history embedded in a
+                site. Whether designing a rehabilitation centre carved into a Hessian
+                hillside or reconfiguring a century-old printing factory for a radical
+                democratic commons, I believe the best buildings are those that emerge
+                from their context rather than imposing themselves upon it.
+              </p>
+              <p class="about-main__text">
+                I am drawn to materials that age with grace: rammed earth walls that carry
+                the weight of the landscape, timber structures that breathe with the
+                seasons, glass that mediates between interior warmth and the world outside.
+                These are not aesthetic preferences alone — they are ethical positions
+                about how buildings should participate in their environment over time.
+              </p>
+              <p class="about-main__text">
+                Healing spaces hold a particular fascination. The architecture of
+                rehabilitation asks how light, air, material, and movement can support
+                recovery — not as a backdrop to medical processes, but as an active
+                participant in wellbeing.
+              </p>
+            </div>
+
+            <!-- Experience at ORT3 -->
+            <div class="about-main__section reveal">
+              <h2 class="about-main__heading">Practice — ORT3 gUG</h2>
+              <p class="about-main__text">
+                Since 2025, I have worked with ORT3 gUG — a Frankfurt-based non-profit
+                architecture agency specialising in the activation of vacant urban spaces.
+                My involvement spans the full HOAI service spectrum, from initial survey
+                documentation through to construction oversight and portfolio production.
+              </p>
+              <p class="about-main__text">
+                The Dondorfdruckerei project — a three-year interim use of a protected
+                1890 printing factory in Bockenheim, initiated by the Schirn Kunsthalle
+                Frankfurt — required coordinating electrical planning, renovation drawings
+                with change-of-use documentation, fire protection layouts, and a flexible
+                spatial concept for nine studio tenants and a 160 m² democratic commons.
+              </p>
+
+              <div class="phase-list" style="margin-top:2rem;">
+                <p style="font-size:0.6875rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-faint);margin-bottom:0.75rem;">HOAI Services Delivered</p>
+                <div class="phase-item"><span class="phase-item__num">LPH 01</span>Survey, documentation</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 02</span>Existing conditions drawings for external stakeholders; research into precedent projects</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 03</span>Technical drawings with conversion status, fire protection, electrical, internal concept studies</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 04</span>Independent elaboration of Schirn floors with architectural office approval</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 05</span>Execution planning (verbal and via specification schedules)</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 06</span>Independent preparation of specification schedules; no formal tendering required</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 08</span>Construction supervision assistance, internal documentation</div>
+                <div class="phase-item"><span class="phase-item__num">LPH 09</span>Portfolio design for further funding and sponsorship acquisition</div>
+              </div>
+            </div>
+
+            <!-- Academic Work -->
+            <div class="about-main__section reveal">
+              <h2 class="about-main__heading">Academic Work — 2025</h2>
+              <div class="timeline">
+
+                <div class="timeline-item">
+                  <span class="tl-year">WiSe 2025</span>
+                  <div>
+                    <p class="tl-title">Neues Reha-Zentrum Böllstein</p>
+                    <p class="tl-subtitle">
+                      Projekt 05 — Stadt und Raum<br>
+                      A multi-level rehabilitation centre embedded into the hillside
+                      topography of Brombachtal, Hessen. Programme: investigation,
+                      treatment, recovery, spa and residential care — distributed
+                      across four vertical levels (−10.00 to +4.00 m).
+                      Constructed in rammed earth and timber, the building mediates
+                      between the public street and the forested landscape below.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="tl-year">2025</span>
+                  <div>
+                    <p class="tl-title">Zwischennutzung Dondorfdruckerei 2.OG</p>
+                    <p class="tl-subtitle">
+                      ORT3 gUG · Bockenheim, Frankfurt<br>
+                      Commons concept for the second floor of the historic Dondorf
+                      printing works: nine studios and a 160 m² radically democratic
+                      communal space with two usage modes — coworking and
+                      event/performance. Opened November 2025.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="tl-year">2025</span>
+                  <div>
+                    <p class="tl-title">Ausbau Leerstand Sachenhausen</p>
+                    <p class="tl-subtitle">
+                      ORT3 gUG · Paradieshofplatz, Frankfurt<br>
+                      Two design variants for the temporary activation of a vacant
+                      courtyard space in Sachenhausen as part of the Uff die Gass
+                      street festival — from minimal façade intervention to full
+                      gastronomy renovation.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section--sm" style="border-top:1px solid var(--border);">
+      <div class="container">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;">
+          <p style="font-family:var(--font-serif);font-size:clamp(1.4rem,3vw,2.2rem);font-weight:300;letter-spacing:-0.01em;">
+            Interested in working together?
+          </p>
+          <a href="contact.html" class="form-submit" style="text-decoration:none;">
+            Get in Touch
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="15" height="15" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__name">Anaïs Burciu</span>
+        <p class="footer__info">Architecture &amp; Urban Design · Frankfurt · 2025</p>
+        <nav class="footer__social" aria-label="Social links">
+          <a href="mailto:anais.burciu@example.com">Email</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
